@@ -1,5 +1,3 @@
-<img width="1081" height="906" alt="Screenshot 2026-12-11 142349" src="https://github.com/user-attachments/assets/7ce5a629-e7f7-4c8c-a6d0-b3aa2552a6be" />
-<img width="1126" height="785" alt="Screenshot 2026-12-11 142253" src="https://github.com/user-attachments/assets/2f1a9bac-3085-4942-ab26-0281e5a0892d" />
 # EXPERIMENT--05-INTERFACING-A-4X4-MATRIX-KEYPAD-AND-DISPLAY-THE-OUTPUT-ON-LCD
 ## Name :PRADEEPA B
 ## Roll no :212225040308
