@@ -1,3 +1,5 @@
+<img width="1081" height="906" alt="Screenshot 2026-12-11 142349" src="https://github.com/user-attachments/assets/7ce5a629-e7f7-4c8c-a6d0-b3aa2552a6be" />
+<img width="1126" height="785" alt="Screenshot 2026-12-11 142253" src="https://github.com/user-attachments/assets/2f1a9bac-3085-4942-ab26-0281e5a0892d" />
 # EXPERIMENT--05-INTERFACING-A-4X4-MATRIX-KEYPAD-AND-DISPLAY-THE-OUTPUT-ON-LCD
 ## Name :PRADEEPA B
 ## Roll no :212225040308
@@ -527,7 +529,19 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 ## Output screen shots of proteus:
+
+<img width="1257" height="792" alt="WhatsApp Image 2026-12-11 at 2 31 16 PM" src="https://github.com/user-attachments/assets/26def152-8c3a-459c-8d6b-9b859a69f518" />
+
 <img width="1917" height="1140" alt="image" src="https://github.com/user-attachments/assets/293f7f07-3b7e-43e9-a952-05e701f69a2f" />
+
+
+
+<img width="1081" height="906" alt="Screenshot 2026-12-11 142349" src="https://github.com/user-attachments/assets/b562f962-02a0-4a29-99fa-a101d0b1b786" />
+
+
+
+<img width="1126" height="785" alt="Screenshot 2026-12-11 142253" src="https://github.com/user-attachments/assets/b6c80caa-9486-4bdc-b7ee-570ce71fbb85" />
+
 
  ## Proteus Layout:
  <img width="1116" height="765" alt="image" src="https://github.com/user-attachments/assets/28a50a99-fd4b-4665-90ce-c0a4d2cdf1a4" />
